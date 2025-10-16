@@ -1,0 +1,5 @@
+{
+  "name": "Flashcard Vocabulary Builder",
+  "description": "An interactive vocabulary app to learn new words using flashcards. Users can add words manually, import/export word lists from CSV files, and switch between card and list views.",
+  "requestFramePermissions": []
+}
